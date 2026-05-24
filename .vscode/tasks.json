@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LeadsGenox: Run site",
+      "type": "shell",
+      "command": "node",
+      "args": ["${workspaceFolder}/leads-genox/server.js"],
+      "options": {
+        "cwd": "${workspaceFolder}/leads-genox",
+        "env": { "PORT": "5500" }
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
